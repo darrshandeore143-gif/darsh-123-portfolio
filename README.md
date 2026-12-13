@@ -2,6 +2,18 @@
 
 A responsive portfolio built with plain HTML, CSS, and JavaScript. No build tools or package installation required.
 
+## Projects
+
+### AWS Serverless WebSocket Chat
+Real-time group chat built entirely on AWS serverless services — API Gateway
+WebSockets, four Lambda handlers, a DynamoDB connections table, an S3-hosted
+chat GUI, and CloudFormation infrastructure as code. Deployed and live in
+ap-southeast-2 (Sydney).
+
+- **Live demo:** http://darshan-websocket-chat-518270655609.s3-website-ap-southeast-2.amazonaws.com
+- **Code & architecture:** [projects/aws-websocket-chat](projects/aws-websocket-chat/README.md)
+- **Stack:** AWS Lambda · API Gateway · DynamoDB · S3 · CloudFormation · IAM · Node.js
+
 ## Included files
 
 - `index.html` — all portfolio sections and project details
