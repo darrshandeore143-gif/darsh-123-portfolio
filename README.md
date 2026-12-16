@@ -1,6 +1,5 @@
 # Darshan Deore — Cloud & DevOps Portfolio
 
-[![CI](https://github.com/darrshandeore143-gif/darsh-123-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/darrshandeore143-gif/darsh-123-portfolio/actions/workflows/ci.yml)
 
 Cloud Support Engineer (Intern) at **Genie US Tech** · Pune, India ·
 building toward Cloud / DevOps / SRE roles.
@@ -12,7 +11,7 @@ building toward Cloud / DevOps / SRE roles.
 ## 🚀 DevOps Showcase
 
 **[devops-showcase/](devops-showcase/README.md)** — five runnable projects
-with architecture diagrams, tests, and CI:
+with architecture diagrams and tests:
 
 1. [Terraform AWS VPC + EC2](devops-showcase/projects/terraform-aws-vpc-ec2/)
 2. [Docker + Kubernetes app](devops-showcase/projects/docker-kubernetes-app/)
