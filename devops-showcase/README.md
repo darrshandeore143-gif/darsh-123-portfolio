@@ -1,6 +1,5 @@
 # Darshan Deore — Cloud / DevOps / SRE Portfolio
 
-[![CI](https://github.com/darrshandeore143-gif/darsh-123-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/darrshandeore143-gif/darsh-123-portfolio/actions/workflows/ci.yml)
 ![AWS](https://img.shields.io/badge/AWS-EC2%20%7C%20S3%20%7C%20VPC%20%7C%20IAM%20%7C%20Lambda-FF9900?logo=amazonaws&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-7B42BC?logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker&logoColor=white)
