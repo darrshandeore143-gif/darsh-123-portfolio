@@ -4,10 +4,12 @@ A real-time group chat application built entirely on AWS serverless services.
 Messages are delivered instantly to every connected user through WebSockets —
 no servers to manage, and it scales automatically with the number of connections.
 
-**Live demo:** http://darshan-websocket-chat-518270655609.s3-website-ap-southeast-2.amazonaws.com
-(open it in two tabs, or share the link, to chat in real time)
-
-**WebSocket endpoint:** `wss://waw2chkey6.execute-api.ap-southeast-2.amazonaws.com/production/`
+> **Status: deployed, verified, then torn down.** This project was deployed
+> live in ap-southeast-2 (Sydney) and verified with two simultaneous clients
+> exchanging messages in real time. The AWS resources were then deleted to
+> protect account credits, so there is no live demo URL. Everything needed
+> to redeploy it in minutes is in this folder — see "Deploy it yourself"
+> below. Cost-aware teardown is part of the project, not an accident.
 
 ## Architecture
 
@@ -68,7 +70,7 @@ Region: **ap-southeast-2 (Asia Pacific — Sydney)**
 
 ```bash
 npm install -g wscat
-wscat -c wss://waw2chkey6.execute-api.ap-southeast-2.amazonaws.com/production/
+wscat -c wss://<your-api-id>.execute-api.<your-region>.amazonaws.com/production/
 > {"action":"sendmessage","message":"Hello everyone"}
 ```
 
@@ -82,4 +84,4 @@ CloudFormation (IaC) · IAM least-privilege policies · Node.js · real-time sys
 ---
 
 Built by **Darshan Deore** — Cloud & DevOps engineer.
-Portfolio: https://github.com/darrshandeore143-gif/darsh-123-portfolio
+Portfolio: https://darrshandeore143-gif.github.io/darsh-123-portfolio/ · More projects: [devops-showcase](../../devops-showcase/README.md)
