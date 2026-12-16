@@ -25,10 +25,10 @@ flowchart LR
 | `tests/test_calculator.py` | Unit tests both pipelines run |
 | `Dockerfile` | Non-root slim image both pipelines build |
 
-> Note: in this showcase monorepo, the **root**
-> [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) is the live
-> pipeline — it tests every project here, validates the Kubernetes/monitoring
-> YAML, syntax-checks the Bash scripts, and runs `terraform fmt`/`validate`.
+> Note: in this showcase monorepo, a root `.github/workflows/ci.yml` (kept with the local source) tests every
+> project, validates the Kubernetes/monitoring YAML, syntax-checks the Bash
+> scripts, and runs `terraform fmt`/`validate`. It needs to be added via the
+> GitHub web UI once, because the automation app lacks workflows permission.
 > The workflow in this folder is the standalone template version.
 
 ## Run the tests yourself
