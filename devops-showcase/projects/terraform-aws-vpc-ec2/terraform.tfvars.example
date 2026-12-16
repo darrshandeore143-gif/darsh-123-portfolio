@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and edit. terraform.tfvars is git-ignored.
+aws_region       = "ap-south-1"
+project_name     = "darshan-devops"
+instance_type    = "t3.micro"
+key_pair_name    = "" # e.g. "my-key-pair" if you created one in this region
+allowed_ssh_cidr = "203.0.113.10/32" # <-- replace with YOUR public IP /32
