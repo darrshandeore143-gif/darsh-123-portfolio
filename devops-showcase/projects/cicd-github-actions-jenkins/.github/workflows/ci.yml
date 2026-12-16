@@ -1,0 +1,40 @@
+name: CI - build, test, docker
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Lint (byte-compile all sources)
+        run: python -m compileall -q app tests
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build Docker image
+        run: docker build -t cicd-sample:${{ github.sha }} .
+
+      - name: Smoke test image
+        run: docker run --rm cicd-sample:${{ github.sha }}
+
+      # Push step is intentionally gated: add registry secrets
+      # (REGISTRY_USERNAME / REGISTRY_PASSWORD) and uncomment.
+      # - name: Push image
+      #   if: github.ref == 'refs/heads/main'
+      #   run: |
+      #     echo "${{ secrets.REGISTRY_PASSWORD }}" | docker login -u "${{ secrets.REGISTRY_USERNAME }}" --password-stdin
+      #     docker tag cicd-sample:${{ github.sha }} ${{ secrets.REGISTRY_USERNAME }}/cicd-sample:latest
+      #     docker push ${{ secrets.REGISTRY_USERNAME }}/cicd-sample:latest
